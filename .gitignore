@@ -1,0 +1,28 @@
+# Secrets and credentials
+.env
+.env.*
+local.properties
+credentials.json
+google-services.json
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Build and temporary artifacts
+build/
+dist/
+work/
+out/
+*.tmp
+*.log
+*.idsig
+*.apk
+*.aab
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
