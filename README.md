@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/app_icon.png" alt="Notein_Handwriting_Notes Icon" width="96" />
+
 # Notein_Handwriting_Notes
 
 ### Version `v2.1.107.0`
