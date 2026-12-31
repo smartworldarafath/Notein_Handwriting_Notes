@@ -1,0 +1,194 @@
+.class public final Lcom/huawei/hms/network/embedded/r6$l;
+.super Lcom/huawei/hms/network/embedded/r6;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/huawei/hms/network/embedded/r6;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "l"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lcom/huawei/hms/network/embedded/r6<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final b:Ljava/lang/String;
+
+.field public final c:Lcom/huawei/hms/network/restclient/Converter;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/huawei/hms/network/restclient/Converter<",
+            "TT;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lcom/huawei/hms/network/restclient/Converter;)V
+    .registers 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/huawei/hms/network/restclient/Converter<",
+            "TT;",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Lcom/huawei/hms/network/embedded/r6;-><init>()V
+
+    const-string v2, "Obfuscation by YRF"
+
+    if-nez p1, :cond_f
+
+    const/4 v2, 0x3
+
+    const-string v1, "Query parameter name must be not null."
+
+    move-object v0, v1
+
+    invoke-static {v0}, Lcom/huawei/hms/network/embedded/r6;->a(Ljava/lang/String;)V
+
+    const/4 v2, 0x7
+
+    :cond_f
+    const/4 v2, 0x3
+
+    iput-object p1, p0, Lcom/huawei/hms/network/embedded/r6$l;->b:Ljava/lang/String;
+
+    const/4 v2, 0x6
+
+    iput-object p2, p0, Lcom/huawei/hms/network/embedded/r6$l;->c:Lcom/huawei/hms/network/restclient/Converter;
+
+    const/4 v2, 0x3
+
+    return-void
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+.end method
+
+
+# virtual methods
+.method public a(Lcom/huawei/hms/network/embedded/u6;Ljava/lang/Object;)V
+    .registers 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/huawei/hms/network/embedded/u6;",
+            "TT;)V"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    move-object v1, p0
+
+    if-nez p2, :cond_5
+
+    const/4 v4, 0x2
+
+    goto :goto_13
+
+    :cond_5
+    const/4 v4, 0x4
+
+    iget-object v0, v1, Lcom/huawei/hms/network/embedded/r6$l;->c:Lcom/huawei/hms/network/restclient/Converter;
+
+    const/4 v4, 0x5
+
+    invoke-virtual {v0, p2}, Lcom/huawei/hms/network/restclient/Converter;->convert(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    move-object p2, v4
+
+    check-cast p2, Ljava/lang/String;
+
+    if-nez p2, :cond_14
+
+    const/4 v4, 0x3
+
+    :goto_13
+    return-void
+
+    :cond_14
+    const/4 v3, 0x5
+
+    iget-object v0, v1, Lcom/huawei/hms/network/embedded/r6$l;->b:Ljava/lang/String;
+
+    const/4 v4, 0x2
+
+    invoke-virtual {p1, v0, p2}, Lcom/huawei/hms/network/embedded/u6;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/4 v4, 0x5
+
+    return-void
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+
+    nop
+.end method

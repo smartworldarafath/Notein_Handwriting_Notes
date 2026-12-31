@@ -1,0 +1,12 @@
+# Keystores & secrets
+*.jks
+*.keystore
+.env
+.env.*
+local.properties
+credentials.json
+google-services.json
+
+# Build / large binary artifacts
+*.apk
+*.dex
